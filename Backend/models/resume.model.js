@@ -92,7 +92,7 @@ const resumeSchema = new mongoose.Schema(
     template: {
       type:mongoose.Schema.Types.ObjectId,
       ref:templateSchema
-    }, //template schema is not yet defined
+    }, 
     skills: [],
   },
   { timestamps: true }

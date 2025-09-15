@@ -1,8 +1,11 @@
 import "dotenv/config";
-import { app } from "./src/app.js";
 import express from "express";
+// import { app } from "./src/app.js";
+import { connectDb } from "./config/db.js";
 
-export const app = express();
+const app = express(); 
+
+connectDb();
 
 app.get("/", (req, res) => {
   res.send("hello world");

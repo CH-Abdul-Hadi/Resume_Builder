@@ -11,10 +11,10 @@ const templateSchema = new mongoose.Schema(
       required: true,
     },
     templateConfig: {
-      sectionOrder: ["about", "experience", "education", "skills"],
+      sectionOrder: [],
       fontStyles: {
         type: String,
-        default: "New Times Roman", //can change to actual font later
+        default: "New Times Roman", 
       },
     },
   },
